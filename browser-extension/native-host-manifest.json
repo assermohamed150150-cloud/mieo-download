@@ -1,0 +1,10 @@
+{
+  "name": "com.mieo.download",
+  "description": "mieo Download native messaging host",
+  "path": "mieo-cli.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ffooneahelidccpijfpjleppkmpbpgfe/",
+    "extension://ffooneahelidccpijfpjleppkmpbpgfe/"
+  ]
+}

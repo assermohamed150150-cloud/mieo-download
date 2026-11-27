@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "mieo Download",
+  "version": "1.0.0",
+  "description": "التقط روابط التحميل وأرسلها إلى برنامج mieo Download — مجاني وبدون حسابات.",
+  "permissions": [
+    "contextMenus",
+    "downloads",
+    "nativeMessaging",
+    "storage",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "mieo Download"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtlWY70TzivQUYF4NoCRr\nhRG5NtA8lXTbQOpir+HPqf7kz9GY8x8GD7Z5iAGM1/AURc7ygxVvDRY8v4SoUo0O\nfDo+8TyIukalQaqB/M8CoqKIkvy41B1LERd0NPsWCK1GD97It2ffg9PFSE+6ZMTX\nJWHC8PH4agYYTWzWPo5hSEy22Y/sVDpbOl0WjEzY9GJi28wSHqyHpCicrsL0lFLQ\n1sCgGHiPmaydJ6kTrV/LzzKRiF/DAZqbr8VQBl6Bolf99TDvT13/VAJa+fio8fBq\nvXrR+CSw6VRKQtOaEXTlFSGnG1BJ//7ptcP89FcoMgCk+CUw3NaDLswP82vjYrk5\njwIDAQAB"
+}

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/mieo-engine", "crates/mieo-cli"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+opt-level = 2
+lto = true
+codegen-units = 1

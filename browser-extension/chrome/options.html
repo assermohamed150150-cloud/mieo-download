@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>إعدادات mieo Download</title>
+<style>
+body{font-family:Tahoma,sans-serif;max-width:560px;margin:30px auto;padding:0 16px;line-height:2}
+label{display:block;font-weight:600;margin-top:12px}
+input,textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{margin-top:16px;padding:9px 22px;background:#1f8a5c;color:#fff;border:0;border-radius:8px;cursor:pointer}
+#saved{color:#1f8a5c;margin-inline-start:10px}
+</style></head>
+<body>
+<h2>إعدادات إضافة mieo Download</h2>
+<label><input type="checkbox" id="enabled" style="width:auto"> تفعيل الإضافة</label>
+<label><input type="checkbox" id="intercept" style="width:auto"> التقاط تحميلات المتصفح تلقائيًا</label>
+<label>أنواع الملفات الملتقطة (مفصولة بفواصل)</label>
+<input id="fileTypes" style="direction:ltr">
+<label>مواقع مستثناة (مفصولة بفواصل)</label>
+<input id="excludedSites" style="direction:ltr" placeholder="example.com, bank.com">
+<button id="save">حفظ</button><span id="saved"></span>
+<script src="options.js"></script>
+</body></html>

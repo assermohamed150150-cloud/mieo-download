@@ -1,0 +1,16 @@
+[package]
+name = "mieo-cli"
+description = "CLI harness for the mieo Download engine (testing and portable-core usage)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mieo-engine = { path = "../mieo-engine" }
+rusqlite = { version = "0.32", features = ["bundled"] }
+anyhow = "1"
+serde_json = "1"
+
+[[bin]]
+name = "mieo-cli"
+path = "src/main.rs"
