@@ -12,16 +12,6 @@ jobs:
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Set up Python (icon pipeline)
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
-      - name: Build icon set from assets/icon-source.png
-        run: |
-          python -m pip install pillow
-          python scripts/make-icons.py
-
       - name: Install Tauri CLI
         run: cargo install tauri-cli --version "^2" --locked
 
