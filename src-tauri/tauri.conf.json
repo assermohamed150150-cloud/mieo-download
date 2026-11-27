@@ -33,8 +33,7 @@
     "windows": {
       "nsis": {
         "installMode": "currentUser",
-        "installerIcon": "icons/icon.ico",
-        "displayInstaller": true
+        "installerIcon": "icons/icon.ico"
       }
     }
   }
